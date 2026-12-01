@@ -1,0 +1,85 @@
+{
+  "sync": {
+    "Ma Sarada Life": {
+      "destination": "G:\\My Drive\\Blog\\Sources\\Saradakosh\\Ma Sarada Life",
+      "expected_files": 37,
+      "actual_files": 37,
+      "copied": 37,
+      "unchanged": 0,
+      "missing": [],
+      "extra": [],
+      "hash_mismatches": [],
+      "subfolders": [],
+      "pass": true
+    },
+    "Ma Sarada Mayer Katha": {
+      "destination": "G:\\My Drive\\Blog\\Sources\\Saradakosh\\Ma Sarada Mayer Katha",
+      "expected_files": 23,
+      "actual_files": 23,
+      "copied": 23,
+      "unchanged": 0,
+      "missing": [],
+      "extra": [],
+      "hash_mismatches": [],
+      "subfolders": [],
+      "pass": true
+    }
+  },
+  "books_lens": {
+    "included_corpus_folders": [
+      "Ma Sarada Life",
+      "Ma Sarada Mayer Katha",
+      "Ma Sarada Mayer Padaprante",
+      "Ramakrishna Kathamrit",
+      "Ramakrishna Lilaprasanga",
+      "Vivekananda Complete Works",
+      "Vivekananda Life"
+    ],
+    "skipped_preexisting_folders": {},
+    "isolated_index_status": {
+      "state": "ready",
+      "error": null,
+      "last_rebuild": "2026-12-01T11:53:40.433473+00:00",
+      "index_ms": 862.93,
+      "generation": "00f7f46a15b6c4c60dedbb96e1c70eb98ddc9c8545673f2e671b2db7ab4ca078",
+      "documents": 60,
+      "nodes": 180,
+      "lenses": 3,
+      "parameters": 125,
+      "dates": 0
+    },
+    "books": {
+      "Ma Sarada Life": {
+        "manifest_path": "G:\\My Drive\\Blog\\Sources\\Saradakosh\\Ma Sarada Life\\sk-structure.json",
+        "write_state": "unchanged",
+        "book": {
+          "id": "structure:book:ma-sarada-life",
+          "title": "Ma Sarada Life",
+          "language": "bn",
+          "order": 3
+        },
+        "documents_prepared": 37,
+        "total_nodes_prepared": 45,
+        "retrieval_count": 44,
+        "retrieval_passages": 45,
+        "in_books_lens_nav": true
+      },
+      "Ma Sarada Mayer Katha": {
+        "manifest_path": "G:\\My Drive\\Blog\\Sources\\Saradakosh\\Ma Sarada Mayer Katha\\sk-structure.json",
+        "write_state": "unchanged",
+        "book": {
+          "id": "structure:book:ma-sarada-mayer-katha",
+          "title": "Ma Sarada Mayer Katha",
+          "language": "bn",
+          "order": 4
+        },
+        "documents_prepared": 23,
+        "total_nodes_prepared": 135,
+        "retrieval_count": 129,
+        "retrieval_passages": 135,
+        "in_books_lens_nav": true
+      }
+    },
+    "pass": true
+  }
+}

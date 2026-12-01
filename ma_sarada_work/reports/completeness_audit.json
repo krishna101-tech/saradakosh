@@ -1,0 +1,65 @@
+{
+  "overall_pass": true,
+  "books": [
+    {
+      "book": "Ma Sarada Life",
+      "original_title": "শ্রীমা সারদা দেবী",
+      "destination_folder": "G:\\My Drive\\Blog\\Sources\\Saradakosh\\Ma Sarada Life",
+      "expected_files": 37,
+      "actual_md_files": 37,
+      "missing_files": [],
+      "extra_files": [],
+      "subfolders": [],
+      "non_md_items": [
+        "desktop.ini",
+        "sk-structure.json"
+      ],
+      "hash_mismatches": [],
+      "filename_issues": [],
+      "unicode_issues": [],
+      "structure_issues": [],
+      "sk_structure_present": true,
+      "sk_structure_documents": 37,
+      "sk_structure_nodes": 45,
+      "sk_structure_matches_files": true,
+      "destination_total_words": 122585,
+      "destination_total_chars": 818432,
+      "destination_bengali_chars": 667653,
+      "source_body_bengali_chars_est": 667698,
+      "bengali_char_coverage_ratio": 0.9999,
+      "total_footnotes": 82,
+      "cross_page_paragraph_joins": 244,
+      "pass": true
+    },
+    {
+      "book": "Ma Sarada Mayer Katha",
+      "original_title": "শ্রীশ্রীমায়ের কথা (অখণ্ড)",
+      "destination_folder": "G:\\My Drive\\Blog\\Sources\\Saradakosh\\Ma Sarada Mayer Katha",
+      "expected_files": 23,
+      "actual_md_files": 23,
+      "missing_files": [],
+      "extra_files": [],
+      "subfolders": [],
+      "non_md_items": [
+        "desktop.ini",
+        "sk-structure.json"
+      ],
+      "hash_mismatches": [],
+      "filename_issues": [],
+      "unicode_issues": [],
+      "structure_issues": [],
+      "sk_structure_present": true,
+      "sk_structure_documents": 23,
+      "sk_structure_nodes": 135,
+      "sk_structure_matches_files": true,
+      "destination_total_words": 127507,
+      "destination_total_chars": 769660,
+      "destination_bengali_chars": 602744,
+      "source_body_bengali_chars_est": 602520,
+      "bengali_char_coverage_ratio": 1.0004,
+      "total_footnotes": 64,
+      "cross_page_paragraph_joins": 171,
+      "pass": true
+    }
+  ]
+}

@@ -21,4 +21,6 @@ webapp/reports/Type_Report.html
 
 # Ma Sarada Life acquisition source caches (non-public PDFs / raw HTML / inspections)
 ma_sarada_work/sources/
+ma_sarada_work/stage_life/
+ma_sarada_work/stage_mayer_katha/
 ma_sarada_work/scripts/__pycache__/
