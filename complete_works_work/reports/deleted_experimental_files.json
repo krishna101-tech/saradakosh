@@ -1,0 +1,122 @@
+{
+  "destination_folder": "G:\\My Drive\\Blog\\Sources\\Saradakosh\\Vivekananda Complete Works",
+  "deleted_files": [
+    {
+      "filename": "1-01-010 Response to Welcome.md",
+      "bytes": 4312,
+      "sha256": "986bc095ce60433989efcecfd6c6d185b358c5b27c76c04c0948bbffd6694c8d",
+      "sk_node_count": 6,
+      "root_metadata": {
+        "id": "d04-n001",
+        "declared": [
+          "p:sv",
+          "b:cw",
+          "b:cw/010",
+          "v:05/14/02"
+        ],
+        "editorial": false,
+        "dates": [
+          {
+            "visible_date": "11 September 1893",
+            "sequence": "1893091110",
+            "sequence_estimated": false,
+            "context": "11 September — Response to Welcome",
+            "parameter_id": "v:05/14/02",
+            "date_role": "delivery",
+            "legacy_chronology_id": "c:d/1893/09-11"
+          }
+        ]
+      },
+      "status": "deleted"
+    },
+    {
+      "filename": "1-01-020 Why We Disagree.md",
+      "bytes": 3496,
+      "sha256": "c61741d472e89c9015a112f73a14f3335f45590f1270e11547e5861536b27677",
+      "sk_node_count": 6,
+      "root_metadata": {
+        "id": "d05-n001",
+        "declared": [
+          "p:sv",
+          "b:cw",
+          "b:cw/020",
+          "v:05/14/03"
+        ],
+        "editorial": false,
+        "dates": [
+          {
+            "visible_date": "15 September 1893",
+            "sequence": "1893091510",
+            "sequence_estimated": false,
+            "context": "15 September — Why We Disagree",
+            "parameter_id": "v:05/14/03",
+            "date_role": "delivery",
+            "legacy_chronology_id": "c:d/1893/09-15"
+          }
+        ]
+      },
+      "status": "deleted"
+    },
+    {
+      "filename": "1-01-030 Paper on Hinduism.md",
+      "bytes": 34024,
+      "sha256": "09d8ab1fcfdc39f5077a992ec77f63ec740ca169b15b581dd885e1a908434144",
+      "sk_node_count": 24,
+      "root_metadata": {
+        "id": "d06-n001",
+        "declared": [
+          "p:sv",
+          "b:cw",
+          "b:cw/030",
+          "v:05/14/03"
+        ],
+        "editorial": false,
+        "dates": [
+          {
+            "visible_date": "19 September 1893",
+            "sequence": "1893091910",
+            "sequence_estimated": false,
+            "context": "19 September — Paper on Hinduism",
+            "parameter_id": "v:05/14/03",
+            "date_role": "delivery",
+            "legacy_chronology_id": "c:d/1893/09-19"
+          }
+        ]
+      },
+      "status": "deleted"
+    }
+  ],
+  "obsolete_registry_entries": {
+    "b:cw": {
+      "lens": "Books",
+      "label": "Vivekananda Complete Works",
+      "parent": null,
+      "level": 1,
+      "order": 1
+    },
+    "b:cw/010": {
+      "lens": "Books",
+      "label": "Response to Welcome",
+      "parent": "b:cw",
+      "level": 2,
+      "order": 1
+    },
+    "b:cw/020": {
+      "lens": "Books",
+      "label": "Why We Disagree",
+      "parent": "b:cw",
+      "level": 2,
+      "order": 2
+    },
+    "b:cw/030": {
+      "lens": "Books",
+      "label": "Paper on Hinduism",
+      "parent": "b:cw",
+      "level": 2,
+      "order": 3
+    }
+  },
+  "remaining_files": [
+    "desktop.ini"
+  ]
+}

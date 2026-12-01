@@ -18,3 +18,10 @@ webapp/reports/Sarada_Devi.html
 webapp/reports/Shri_Ramakrishna_Math.html
 webapp/reports/Shri_Ramakrishna_Mission.html
 webapp/reports/Type_Report.html
+
+# Complete Works acquisition transient caches, staging, copyrighted source ledger, and dashboard
+complete_works_work/cache/
+complete_works_work/stage_md/
+complete_works_work/manifests/conversion_ledger.json
+complete_works_work/cw_dashboard.html
+complete_works_work/scripts/__pycache__/

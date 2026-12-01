@@ -1,0 +1,66 @@
+{
+  "volume_audit": {
+    "volumes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "pass": true
+  },
+  "series_audit": {
+    "series_gaps": [],
+    "pass": true
+  },
+  "chapter_audit": {
+    "expected": 1449,
+    "actual": 1449,
+    "missing": [],
+    "extra": [],
+    "chapter_numbering_gaps": [],
+    "pass": true
+  },
+  "word_fidelity_audit": {
+    "total_md_words": 1542689,
+    "total_md_chars": 8447328,
+    "failures_count": 0,
+    "failures": [],
+    "pass": true
+  },
+  "truncation_audit": {
+    "issues_count": 0,
+    "issues": [],
+    "pass": true
+  },
+  "footnote_audit": {
+    "issues_count": 0,
+    "issues": [],
+    "pass": true
+  },
+  "unicode_audit": {
+    "devanagari_chars": 35775,
+    "bengali_chars": 0,
+    "issues_count": 0,
+    "issues": [],
+    "pass": true
+  },
+  "duplicate_audit": {
+    "duplicate_content_groups": {},
+    "count": 0
+  },
+  "filename_audit": {
+    "issues_count": 0,
+    "issues": [],
+    "pass": true
+  },
+  "books_lens_audit": {
+    "issues_count": 0,
+    "issues": [],
+    "pass": true
+  }
+}

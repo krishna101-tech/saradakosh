@@ -1,0 +1,19 @@
+{
+  "destination_folder": "G:\\My Drive\\Blog\\Sources\\Saradakosh\\Vivekananda Complete Works",
+  "expected_md_files": 1449,
+  "actual_md_files": 1449,
+  "copied_this_run": 0,
+  "unchanged_this_run": 1449,
+  "missing_in_destination": [],
+  "extra_in_destination": [],
+  "hash_mismatches": [],
+  "subfolders": [],
+  "non_md_items": [
+    "desktop.ini",
+    "sk-structure.json"
+  ],
+  "experimental_files_absent": true,
+  "destination_total_words": 1542689,
+  "destination_total_bytes": 8539043,
+  "pass": true
+}

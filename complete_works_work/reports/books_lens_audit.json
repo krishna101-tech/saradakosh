@@ -1,0 +1,43 @@
+{
+  "manifest_path": "G:\\My Drive\\Blog\\Sources\\Saradakosh\\Vivekananda Complete Works\\sk-structure.json",
+  "write_state": "unchanged",
+  "book": {
+    "id": "structure:book:vivekananda-complete-works",
+    "title": "Vivekananda Complete Works",
+    "language": "en",
+    "order": 1
+  },
+  "documents_prepared": 1449,
+  "total_nodes_prepared": 1674,
+  "included_corpus_folders": [
+    "Ma Sarada Life",
+    "Ramakrishna Lilaprasanga",
+    "Vivekananda Complete Works",
+    "Vivekananda Life"
+  ],
+  "preexisting_unprepared_folders_skipped": {
+    "Ramakrishna Kathamrit": "Ramakrishna Kathamrit/0-001 ভূমিকা.md:1 heading is missing its sk:node metadata comment; prepare plain chapters with python -m reader.prepare"
+  },
+  "isolated_index_status": {
+    "state": "ready",
+    "error": null,
+    "last_rebuild": "2026-12-01T08:14:43.969401+00:00",
+    "index_ms": 6750.43,
+    "generation": "41fc5e123646be8f0bcc0ee3f409eeaa17261dba5a532c588665a04bfa8ae7c9",
+    "documents": 1449,
+    "nodes": 1674,
+    "lenses": 3,
+    "parameters": 1513,
+    "dates": 0
+  },
+  "retrieval_cw_book_count": 1470,
+  "retrieval_cw_book_passages": 1674,
+  "obsolete_b_cw_in_navigation": [],
+  "obsolete_registry_b_cw_match_counts": {
+    "b:cw": 0,
+    "b:cw/010": 0,
+    "b:cw/020": 0,
+    "b:cw/030": 0
+  },
+  "pass": true
+}

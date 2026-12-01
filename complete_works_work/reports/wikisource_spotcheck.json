@@ -1,0 +1,92 @@
+{
+  "checks": [
+    {
+      "filename": "01-02-003 Paper on Hinduism.md",
+      "resolved_wikisource_title": "The Complete Works of Swami Vivekananda/Volume 1/Addresses at The Parliament of Religions/Paper on Hinduism",
+      "status": "ok",
+      "phrase_comparisons": [
+        {
+          "phrase": "Note from devotee",
+          "in_our_md": true,
+          "in_wikisource": false
+        },
+        {
+          "phrase": "three religions now stand in the world",
+          "in_our_md": true,
+          "in_wikisource": true
+        },
+        {
+          "phrase": "Vedas",
+          "in_our_md": true,
+          "in_wikisource": true
+        }
+      ]
+    },
+    {
+      "filename": "01-01-005 Introduction.md",
+      "resolved_wikisource_title": "The Complete Works of Swami Vivekananda/Volume 9/Letters - Fifth Series/CXCV Introduction",
+      "status": "ok",
+      "phrase_comparisons": [
+        {
+          "phrase": "eight volumes",
+          "in_our_md": false,
+          "in_wikisource": false
+        },
+        {
+          "phrase": "nine volumes",
+          "in_our_md": true,
+          "in_wikisource": false
+        },
+        {
+          "phrase": "Nivedita",
+          "in_our_md": false,
+          "in_wikisource": false
+        }
+      ]
+    },
+    {
+      "filename": "03-04-003 The Naturalness of Bhakti-Yoga and its Central Secret.md",
+      "resolved_wikisource_title": "The Complete Works of Swami Vivekananda/Volume 3/Para-Bhakti or Supreme Devotion/The Naturalness of Bhakti-Yoga and its Central Secret",
+      "status": "ok",
+      "phrase_comparisons": [
+        {
+          "phrase": "naturalness",
+          "in_our_md": true,
+          "in_wikisource": true
+        },
+        {
+          "phrase": "central secret",
+          "in_our_md": true,
+          "in_wikisource": true
+        },
+        {
+          "phrase": "love",
+          "in_our_md": false,
+          "in_wikisource": true
+        }
+      ]
+    },
+    {
+      "filename": "09-05-007 One Circle More.md",
+      "resolved_wikisource_title": "The Complete Works of Swami Vivekananda/Volume 9/Writings: Prose and Poems(Original and Translated)/One Circle More",
+      "status": "ok",
+      "phrase_comparisons": [
+        {
+          "phrase": "One Circle More",
+          "in_our_md": true,
+          "in_wikisource": true
+        },
+        {
+          "phrase": "circle",
+          "in_our_md": true,
+          "in_wikisource": true
+        },
+        {
+          "phrase": "handwritten",
+          "in_our_md": false,
+          "in_wikisource": false
+        }
+      ]
+    }
+  ]
+}

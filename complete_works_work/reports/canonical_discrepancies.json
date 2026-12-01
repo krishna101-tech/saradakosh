@@ -1,0 +1,180 @@
+{
+  "matched": 1418,
+  "verified_with_notes": 31,
+  "unmatched": 0,
+  "discrepancies": [
+    {
+      "filename": "06-05-147 CXLVII Mrs. Bull.md",
+      "epub_label": "6.4.147 Mrs. Bull",
+      "similarity": 0.878,
+      "md_words": 18,
+      "epub_words": 23
+    },
+    {
+      "filename": "07-06-033 XXXII Dear.md",
+      "epub_label": "7.5.32 Alambazar Math Members",
+      "similarity": 0.493,
+      "md_words": 2116,
+      "epub_words": 2589
+    },
+    {
+      "filename": "07-06-034 XXXIII Sister.md",
+      "reason": "EPUB merged letter XXXIII under NCX 7.5.32",
+      "epub_label": "7.5.32 Alambazar Math Members"
+    },
+    {
+      "filename": "09-02-068 LXVIII Mrs. G. W. Hale.md",
+      "epub_label": "9.1.68 Mrs. G. W. Hale",
+      "similarity": 0.7887,
+      "md_words": 83,
+      "epub_words": 59
+    },
+    {
+      "filename": "09-02-093 XCIII Sir.md",
+      "epub_label": "9.1.93 Mr. Francis Leggett",
+      "similarity": 0.8438,
+      "md_words": 71,
+      "epub_words": 57
+    },
+    {
+      "filename": "09-02-103 CIII Madras Committee.md",
+      "epub_label": "9.1.103 Madras Committee",
+      "similarity": 0.495,
+      "md_words": 54,
+      "epub_words": 148
+    },
+    {
+      "filename": "09-02-104 CIV Gentlemen.md",
+      "reason": "EPUB merged letter CIV under NCX 9.1.103",
+      "epub_label": "9.1.103 Madras Committee"
+    },
+    {
+      "filename": "09-02-106 CVI Mrs. Bull—.md",
+      "epub_label": "9.1.106 Mrs. Ole Bull",
+      "similarity": 0.7911,
+      "md_words": 287,
+      "epub_words": 436
+    },
+    {
+      "filename": "09-02-107 CVII Ram Ram.md",
+      "reason": "EPUB merged letter CVII under NCX 9.1.106",
+      "epub_label": "9.1.106 Mrs. Ole Bull"
+    },
+    {
+      "filename": "09-02-142 CXLII Sister Christine.md",
+      "epub_label": "9.1.142 Sister Christine",
+      "similarity": 0.7797,
+      "md_words": 33,
+      "epub_words": 26
+    },
+    {
+      "filename": "09-05-007 One Circle More.md",
+      "epub_label": "9.4.7 One Circle More",
+      "similarity": 0.6946,
+      "md_words": 150,
+      "epub_words": 89
+    },
+    {
+      "filename": "09-09-003 Chicago Record, September 11, 1893.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-009 Daily Iowa Capitol, November 29, 1893.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-014 Minneapolis Journal, December 15, 1893.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-017 Detroit Tribune, February 19, 1894.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 1,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-026 New York Daily Tribune, April 25, 1894.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-032 Greenacre Voice, 1894.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-033 Boston Evening Transcript, August 15, 1894.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-039 Baltimore News, November 3, 1894.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-042 New York Herald, January 19, 1896.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-045 News Tribune, March 16, 1896.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-048 Boston Evening Transcript, March 27, 1896.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-055 Los Angeles Herald, January 26, 1900.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-058 Oakland Tribune, February 26, 1900.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-062 London Morning Post, October 23, 1895.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-063 Christian Commonwealth, November 14, 1895.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-074 The Indian Mirror, June 29, 1895.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    },
+    {
+      "filename": "09-09-084 The Indian Mirror, February 24, 1898.md",
+      "reason": "Vol 9 newspaper partial hit",
+      "hits": 2,
+      "checks": 3
+    }
+  ]
+}
