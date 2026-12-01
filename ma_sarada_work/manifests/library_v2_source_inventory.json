@@ -1,0 +1,495 @@
+{
+  "baseline_links_count": 55,
+  "approved_reader_links_count": 165,
+  "proposed_additions_count": 161,
+  "excluded_new_candidates_count": 11,
+  "baseline_anomalies_count": 1,
+  "required_gaps_count": 2,
+  "approved_by_ledger": {
+    "research-001-084.json": 4,
+    "tms_ebooks_verified_drive_mirror_2026-11-01": 161
+  },
+  "adj_counts": {
+    "baseline_links_preserved": 55,
+    "approved_reader_links": 165,
+    "approved_books": 66,
+    "proposed_additions": 161,
+    "newly_approved_existing_baseline_matches": 4,
+    "excluded_new_candidates": 11
+  },
+  "unresolved_books_without_candidates_count": 59,
+  "unresolved_books_without_candidates": [
+    {
+      "book_id": 3,
+      "title": "Life of Sri Ramakrishna",
+      "original_title": "Life of Sri Ramakrishna",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "No newly approved complete free text. Baseline PDF access and attribution unresolved; storefront excluded."
+    },
+    {
+      "book_id": 4,
+      "title": "Sri Ramakrishna: A Biography",
+      "original_title": "Sri Ramakrishna: A Biography",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "Reject baseline archive as evidence of complete book: essay/edition mismatch. Complete free edition gap remains."
+    },
+    {
+      "book_id": 5,
+      "title": "The Life of Ramakrishna",
+      "original_title": "La vie de Ramakrishna",
+      "language": "French",
+      "status": "researched_with_gaps",
+      "outcome": "DLI scan promising but rights and end-to-end completeness unresolved; borrowing/preview editions and blocked mirror excluded."
+    },
+    {
+      "book_id": 6,
+      "title": "Ramakrishna as We Saw Him",
+      "original_title": "Ramakrishna as We Saw Him",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "No complete free edition verified; bookstore excluded."
+    },
+    {
+      "book_id": 7,
+      "title": "Sri Ramakrishna: Life and Message",
+      "original_title": "परमहंस चरित",
+      "language": "Hindi",
+      "status": "researched_with_gaps",
+      "outcome": "No complete free text verified; English/Hindi variant researched."
+    },
+    {
+      "book_id": 8,
+      "title": "Sri Ramakrishna: God of All",
+      "original_title": "Sri Ramakrishna: God of All",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "Preview excluded; no complete free text verified."
+    },
+    {
+      "book_id": 9,
+      "title": "নিজমুখে শ্রীরামকৃষ্ণের জীবন ও উপলব্ধি",
+      "original_title": "নিজমুখে শ্রীরামকৃষ্ণের জীবন ও উপলব্ধি",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Storefront excluded. Author/page-count editorial discrepancy; no complete free text."
+    },
+    {
+      "book_id": 10,
+      "title": "ব্রাহ্ম ও খ্রিস্টান অনুরাগীদের চোখে শ্রীরামকৃষ্ণ",
+      "original_title": "ব্রাহ্ম ও খ্রিস্টান অনুরাগীদের চোখে শ্রীরামকৃষ্ণ",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Storefront excluded; no free complete text; catalog language/title ambiguity."
+    },
+    {
+      "book_id": 11,
+      "title": "রামকৃষ্ণের অন্ত্যলীলা",
+      "original_title": "রামকৃষ্ণের অন্ত্যলীলা",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Both volumes remain gap; commercial and citation-only sources excluded."
+    },
+    {
+      "book_id": 12,
+      "title": "শ্রীরামকৃষ্ণ পুঁথি",
+      "original_title": "শ্রীরামকৃষ্ণ পুঁথি",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Strong Bengali candidate, author correction required; complete final-chapter/access audit pending."
+    },
+    {
+      "book_id": 13,
+      "title": "শ্রীরামকৃষ্ণ লীলাকথা",
+      "original_title": "শ্রীরামকৃষ্ণ লীলাকথা",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "No complete free text verified; sale/preview excluded."
+    },
+    {
+      "book_id": 15,
+      "title": "শ্রীরামকৃষ্ণের অনুধ্যান",
+      "original_title": "শ্রীরামকৃষ্ণের অনুধ্যান",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Substantial Bengali scan; rights unresolved, hold from new approval."
+    },
+    {
+      "book_id": 16,
+      "title": "সমসাময়িক দৃষ্টিতে শ্রীরামকৃষ্ণ",
+      "original_title": "সমসাময়িক দৃষ্টিতে শ্রীরামকৃষ্ণ",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Sales only; no full free text; possible expanded title/editor identity recorded."
+    },
+    {
+      "book_id": 19,
+      "title": "Sri Sarada Devi and Her Divine Play",
+      "original_title": "Sri Sarada Devi and Her Divine Play",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "Store/trial/citation-only matches excluded; no complete free edition verified."
+    },
+    {
+      "book_id": 20,
+      "title": "Sri Sarada Devi: The Holy Mother",
+      "original_title": "Sri Sarada Devi: The Holy Mother",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "Blocked PDF and edition ambiguity; no newly approved full text."
+    },
+    {
+      "book_id": 21,
+      "title": "A Short Life of the Holy Mother",
+      "original_title": "A Short Life of the Holy Mother",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "Official free ebook acquisition listing verified;93pageVivekavaniPDFfullstructureverified,mirrorrightsunclear. GooglePlaybodyreadbackstillneeded."
+    },
+    {
+      "book_id": 22,
+      "title": "Sri Sarada Devi: A Biography in Pictures",
+      "original_title": "Sri Sarada Devi: A Biography in Pictures",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "Commercial/locate-only matches excluded; no complete free album."
+    },
+    {
+      "book_id": 23,
+      "title": "মা ও জয়রামবাটী",
+      "original_title": "মা ও জয়রামবাটী",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Citation/excerpt excluded; no full free text."
+    },
+    {
+      "book_id": 24,
+      "title": "মাতৃদর্শন",
+      "original_title": "মাতৃদর্শন",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Reject homonym Matridarshan JyotishChandraRoy; official store only for correct book."
+    },
+    {
+      "book_id": 25,
+      "title": "My Blessed Days with Holy Mother",
+      "original_title": "মাতৃসান্নিধ্যে",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "No complete free text verified; publisher store and audiobook excerpt/series excluded from text candidates."
+    },
+    {
+      "book_id": 26,
+      "title": "মায়ের চিঠি",
+      "original_title": "মায়ের চিঠি",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Only official sales reference; no complete free letters collection verified."
+    },
+    {
+      "book_id": 27,
+      "title": "মায়ের পদপ্রান্তে ১-৪",
+      "original_title": "মায়ের পদপ্রান্তে ১-৪",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "No public complete1–4 found. Vol5 excluded from canonical coverage. Baseline Purnananda vs publisherPurnatmananda discrepancy. Private matches coordinator-confirmed, restricted and withheld."
+    },
+    {
+      "book_id": 28,
+      "title": "মায়ের মহিমায় উদ্ভাসিত দক্ষিণাপথ",
+      "original_title": "মায়ের মহিমায় উদ্ভাসিত দক্ষিণাপথ",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Sales only; no complete free text."
+    },
+    {
+      "book_id": 29,
+      "title": "শ্রীশ্রী মায়ের জীবনকথা",
+      "original_title": "শ্রীশ্রী মায়ের জীবনকথা",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Citation-only source rejected as full text; no complete free edition."
+    },
+    {
+      "book_id": 30,
+      "title": "শ্রীশ্রী সারদাদেবী",
+      "original_title": "শ্রীশ্রী সারদাদেবী",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Index candidate requires linked-body/rights verification; no approved complete public text yet."
+    },
+    {
+      "book_id": 31,
+      "title": "শ্রীশ্রীমায়ের বাড়ী ও উদ্বোধন কার্যালয়",
+      "original_title": "শ্রীশ্রীমায়ের বাড়ী ও উদ্বোধন কার্যালয়",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Store/history page excluded as complete book; free-text gap."
+    },
+    {
+      "book_id": 32,
+      "title": "The Complete Works of Swami Vivekananda",
+      "original_title": "The Complete Works of Swami Vivekananda",
+      "language": "not clear",
+      "status": "researched_with_gaps",
+      "outcome": "Nine-volume index candidate; full-volume body audit not completed. Bengali10 baseline volumes require health/coverage audit."
+    },
+    {
+      "book_id": 43,
+      "title": "Letters of Swami Vivekananda",
+      "original_title": "Letters of Swami Vivekananda",
+      "language": "not clear",
+      "status": "researched_with_gaps",
+      "outcome": "Hold new approval: collection/edition completeness unresolved despite substantial free individual letters."
+    },
+    {
+      "book_id": 45,
+      "title": "Poems of Swami Vivekananda",
+      "original_title": "Poems of Swami Vivekananda",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "Selected poetry/store excluded; anthology completeness/free-text gap."
+    },
+    {
+      "book_id": 46,
+      "title": "Vivekananda: His Call to the Nation",
+      "original_title": "Vivekananda: His Call to the Nation",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "Commercial ebook listing only; free complete-book gap."
+    },
+    {
+      "book_id": 47,
+      "title": "The Message of Vivekananda",
+      "original_title": "The Message of Vivekananda",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "Sale/sample pages excluded; no complete free48pagework."
+    },
+    {
+      "book_id": 50,
+      "title": "Swami Vivekananda in the West: New Discoveries",
+      "original_title": "Swami Vivekananda in the West: New Discoveries",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "No complete free six-volume set verified; all6remain gaps."
+    },
+    {
+      "book_id": 53,
+      "title": "Swami Vivekananda in America",
+      "original_title": "Swami Vivekananda in America",
+      "language": "English",
+      "status": "researched",
+      "outcome": "Exact-title bibliography found; no verified free whole text."
+    },
+    {
+      "book_id": 54,
+      "title": "Swami Vivekananda in Chicago",
+      "original_title": "Swami Vivekananda in Chicago",
+      "language": "English",
+      "status": "researched",
+      "outcome": "Publisher identity confirmed; no verified free complete text."
+    },
+    {
+      "book_id": 56,
+      "title": "স্বামী বিবেকানন্দ ও সমকালীন ভারতবর্ষ",
+      "original_title": "স্বামী বিবেকানন্দ ও সমকালীন ভারতবর্ষ",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Volume1 archive body inspected but held; no verified complete seven-volume set."
+    },
+    {
+      "book_id": 57,
+      "title": "কাশীধামে স্বামী বিবেকানন্দ",
+      "original_title": "কাশীধামে স্বামী বিবেকানন্দ",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Bengali scan/transcription lead verified at sample level; whole reader held."
+    },
+    {
+      "book_id": 58,
+      "title": "বিবেকানন্দের জীবনের ঘটনাবলী",
+      "original_title": "বিবেকানন্দের জীবনের ঘটনাবলী",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Volume1 scan/introduction leads; no verified free complete three-volume set."
+    },
+    {
+      "book_id": 60,
+      "title": "লন্ডনে স্বামী বিবেকানন্দ ১-২",
+      "original_title": "লন্ডনে স্বামী বিবেকানন্দ ১-২",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Bengali Volume1 scan/sample lead; two-volume coverage unverified."
+    },
+    {
+      "book_id": 61,
+      "title": "স্বামী বিবেকানন্দের বাল্যজীবনী",
+      "original_title": "স্বামী বিবেকানন্দের বাল্যজীবনী",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Title/author bibliography found; complete free text remains a gap."
+    },
+    {
+      "book_id": 62,
+      "title": "স্বামীজীর পদপ্রান্তে",
+      "original_title": "স্বামীজীর পদপ্রান্তে",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Matching Bengali archive body; held for rights and scan/fidelity QA."
+    },
+    {
+      "book_id": 63,
+      "title": "স্মৃতির আলোয় স্বামীজী",
+      "original_title": "স্মৃতির আলোয় স্বামীজী",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Official scope confirmed and archive body inspected; rights/edition held."
+    },
+    {
+      "book_id": 64,
+      "title": "স্বামীজীর স্মৃতিসঞ্চয়ন",
+      "original_title": "স্বামীজীর স্মৃতিসঞ্চয়ন",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Identity/citation corroborated; no verified complete free reader."
+    },
+    {
+      "book_id": 65,
+      "title": "The Eternal Companion: Life and Teachings of Swami Brahmananda",
+      "original_title": "The Eternal Companion: Life and Teachings of Swami Brahmananda",
+      "language": "English",
+      "status": "researched",
+      "outcome": "Official identity confirmed; PDF blocked and library borrow/preview only."
+    },
+    {
+      "book_id": 66,
+      "title": "A Guide to Spiritual Life",
+      "original_title": "ধর্ম প্রসঙ্গে স্বামী ব্রহ্মানন্দ",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Translation relationship confirmed; complete free English/Bengali gap."
+    },
+    {
+      "book_id": 68,
+      "title": "Swami Brahmanander Smritikatha",
+      "original_title": "স্বামী ব্রহ্মানন্দের স্মৃতিকথা",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Official Bengali title confirmed; free whole-text gap."
+    },
+    {
+      "book_id": 69,
+      "title": "রাজা মহারাজ",
+      "original_title": "রাজা মহারাজ",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Official identity confirmed; archive body unavailable and held."
+    },
+    {
+      "book_id": 70,
+      "title": "Japa and Dhyana in a Nutshell",
+      "original_title": "Japa and Dhyana in a Nutshell",
+      "language": "English",
+      "status": "researched",
+      "outcome": "Exact English booklet bibliography verified; free complete-reader gap."
+    },
+    {
+      "book_id": 71,
+      "title": "Sadhan Prasange Raja Maharaj",
+      "original_title": "সাধন প্রসঙ্গে রাজা মহারাজ",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Exact compilation identified; complete free-reader gap."
+    },
+    {
+      "book_id": 72,
+      "title": "ব্রহ্মানন্দ ও রামকৃষ্ণ মিশন",
+      "original_title": "ব্রহ্মানন্দ ও রামকৃষ্ণ মিশন",
+      "language": "Bengali",
+      "status": "researched",
+      "outcome": "Matching substantial Bengali archive body; held for rights/edition QA."
+    },
+    {
+      "book_id": 73,
+      "title": "ব্রহ্মানন্দ চরিত",
+      "original_title": "ব্রহ্মানন্দ চরিত",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "No verified complete free Bengali/English text in bounded exact-title and transliterated searches. Retail metadata only; unresolved public text gap."
+    },
+    {
+      "book_id": 76,
+      "title": "ব্রহ্মানন্দ স্মৃতিকণা",
+      "original_title": "ব্রহ্মানন্দ স্মৃতিকণা",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Identity confirmed by primary publisher description; no complete free reader verified in bounded Bengali/romanized searches."
+    },
+    {
+      "book_id": 77,
+      "title": "স্বামী ব্রহ্মানন্দ",
+      "original_title": "স্বামী ব্রহ্মানন্দ",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "No complete free text of exact Ashokananda standalone Bengali book verified. Institutional compilation with Ashokananda chapter is not substituted; edition/title provenance remains a gap."
+    },
+    {
+      "book_id": 78,
+      "title": "Memories of a Loving Soul",
+      "original_title": "Memories of a Loving Soul: Teachings & Reminiscences of Swami Premananda",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "Exact English identity confirmed; Bengali translation relation established toID81. No complete free public English/Bengali reader verified by bounded searches; institutional catalogues are not book bodies."
+    },
+    {
+      "book_id": 79,
+      "title": "Swami Premananda: Love Incarnate",
+      "original_title": "Swami Premananda: Love Incarnate",
+      "language": "English",
+      "status": "researched_with_gaps",
+      "outcome": "Publisher identity established for240page English book; free institutional full text not verified. Selected-passages results rejected; unrelated short60page Chetanananda title not substituted."
+    },
+    {
+      "book_id": 80,
+      "title": "Swami Premanander Jivan O Smritikatha",
+      "original_title": "স্বামী প্রেমানন্দের জীবন ও স্মৃতিকথা",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Exact Bengali compilation verified from primary shop metadata/description; heading author discrepancy documented. No complete free text verified; sample pages and catalogs insufficient."
+    },
+    {
+      "book_id": 81,
+      "title": "Premik Purush Premananda",
+      "original_title": "প্রেমিক পুরুষ প্রেমানন্দ",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Bengali translation identity and relation toEnglishID78 established. No verified complete free text in Bengali/romanized bounded searches; preserve separate baseline identity."
+    },
+    {
+      "book_id": 82,
+      "title": "Kathaprasange Swami Premananda",
+      "original_title": "কথাপ্রসঙ্গে স্বামী প্রেমানন্দ",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Bengali whole-book reader gap. Authorized English serial instalment found and read but cannot establish complete book coverage without full instalment/end audit; not approved as full text."
+    },
+    {
+      "book_id": 83,
+      "title": "প্রেমানন্দ",
+      "original_title": "প্রেমানন্দ",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Exact short-title Bengali book body and edition not located. Author/short-title reference found in journal mirror; relation toID82 remains unresolved. Serial excerpts and non-English storefront translations not accepted as whole text."
+    },
+    {
+      "book_id": 84,
+      "title": "প্রেমানন্দ জীবনচরিত",
+      "original_title": "প্রেমানন্দ জীবনচরিত",
+      "language": "Bengali",
+      "status": "researched_with_gaps",
+      "outcome": "Publication identity corroborated with primary news and matching author/title retail listing. No complete free Bengali/English text verified after original/transliterated variants; citation and retail gaps retained."
+    }
+  ]
+}

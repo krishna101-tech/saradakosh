@@ -18,3 +18,7 @@ webapp/reports/Sarada_Devi.html
 webapp/reports/Shri_Ramakrishna_Math.html
 webapp/reports/Shri_Ramakrishna_Mission.html
 webapp/reports/Type_Report.html
+
+# Ma Sarada Life acquisition source caches (non-public PDFs / raw HTML / inspections)
+ma_sarada_work/sources/
+ma_sarada_work/scripts/__pycache__/
